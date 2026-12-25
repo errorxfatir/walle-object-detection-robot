@@ -873,7 +873,7 @@ These are not in the code yet, but the car has room for them. Free pins: 2, 12, 
 
 ## Credits
 
-- The idea and the original wiring come from a YouTube obstacle avoiding robot tutorial by **Lee Curiosity**. This version has been rewritten with stop-and-go driving, median filtering, braking, a configurable servo centre and test sketches for every part.
+
 - Diagrams in `docs/images` were drawn for this project. Photos show our own build.
 
 If this project helped you, give it a star on GitHub and share your own build!
